@@ -27,7 +27,6 @@ func encrypt(key int, plainText string) (result string) {
 		return r
 
 	}
-
 	strings.Map(findOne, plainText)
 	return hashedString
 }
